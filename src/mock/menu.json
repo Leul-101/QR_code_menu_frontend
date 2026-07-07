@@ -1,0 +1,253 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "Cake",
+      "icon": "cake",
+      "display_order": 1
+    },
+    {
+      "id": 2,
+      "name": "Coffee",
+      "icon": "local_cafe",
+      "display_order": 2
+    },
+    {
+      "id": 3,
+      "name": "Food",
+      "icon": "restaurant",
+      "display_order": 3
+    },
+    {
+      "id": 4,
+      "name": "Drinks",
+      "icon": "local_drink",
+      "display_order": 4
+    },
+    {
+      "id": 5,
+      "name": "Others",
+      "icon": "more_horiz",
+      "display_order": 5
+    }
+  ],
+  "featuredItems": [
+    {
+      "id": 1,
+      "name": "Signature Espresso",
+      "short_description": "Rich & bold single origin.",
+      "price": 4.5,
+      "image": null,
+      "category_id": 2,
+      "show_home": true,
+      "is_available": true
+    },
+    {
+      "id": 2,
+      "name": "Dark Truffle Cake",
+      "short_description": null,
+      "price": 7.0,
+      "image": null,
+      "category_id": 1,
+      "show_home": true,
+      "is_available": true
+    },
+    {
+      "id": 3,
+      "name": "Artisan Avo Toast",
+      "short_description": null,
+      "price": 12.5,
+      "image": null,
+      "category_id": 3,
+      "show_home": true,
+      "is_available": true
+    },
+    {
+      "id": 4,
+      "name": "Vanilla Iced Latte",
+      "short_description": "House-made syrup.",
+      "price": 5.5,
+      "image": null,
+      "category_id": 2,
+      "show_home": true,
+      "is_available": true
+    }
+  ],
+  "items": [
+    {
+      "id": 1,
+      "name": "Signature Espresso",
+      "short_description": "Rich & bold single origin.",
+      "description": "A perfect balance of rich, intense double espresso and smooth, velvety steamed milk. Creating a microfoam texture that enhances the coffee's natural sweetness without overpowering it.",
+      "price": 4.5,
+      "image": null,
+      "category_id": 2,
+      "show_home": true,
+      "is_available": true,
+      "ingredients": [
+        "Double Espresso",
+        "Steamed Milk"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Dark Truffle Cake",
+      "short_description": null,
+      "description": "Decadent dark chocolate cake layered with rich ganache, made fresh daily.",
+      "price": 7.0,
+      "image": null,
+      "category_id": 1,
+      "show_home": true,
+      "is_available": true,
+      "ingredients": [
+        "Dark Chocolate",
+        "Ganache",
+        "Flour",
+        "Eggs"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Artisan Avo Toast",
+      "short_description": null,
+      "description": "Artisanal avocado toast on rustic sourdough, topped with microgreens and a sprinkle of chili flakes.",
+      "price": 12.5,
+      "image": null,
+      "category_id": 3,
+      "show_home": true,
+      "is_available": true,
+      "ingredients": [
+        "Sourdough",
+        "Avocado",
+        "Microgreens",
+        "Chili Flakes"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Vanilla Iced Latte",
+      "short_description": "House-made syrup.",
+      "description": "Freshly brewed espresso over ice with house-made vanilla syrup and cold milk.",
+      "price": 5.5,
+      "image": null,
+      "category_id": 2,
+      "show_home": true,
+      "is_available": true,
+      "ingredients": [
+        "Espresso",
+        "Cold Milk",
+        "Vanilla Syrup",
+        "Ice"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Flat White",
+      "short_description": "Rich espresso with velvety micro-foam.",
+      "description": "Rich espresso with velvety micro-foam, perfectly balanced for a smooth finish.",
+      "price": 4.5,
+      "image": null,
+      "category_id": 2,
+      "show_home": false,
+      "is_available": true,
+      "ingredients": [
+        "Double Espresso",
+        "Steamed Milk"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Caramel Macchiato",
+      "short_description": "Vanilla syrup, espresso & caramel drizzle.",
+      "description": "Freshly steamed milk with vanilla-flavored syrup marked with espresso and caramel drizzle.",
+      "price": 5.25,
+      "image": null,
+      "category_id": 2,
+      "show_home": false,
+      "is_available": true,
+      "ingredients": [
+        "Espresso",
+        "Steamed Milk",
+        "Vanilla Syrup",
+        "Caramel Drizzle"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Cold Brew",
+      "short_description": "Steeped 20 hours, smooth finish.",
+      "description": "Steeped for 20 hours for a smooth, full-bodied flavor without the bitterness.",
+      "price": 4.75,
+      "image": null,
+      "category_id": 2,
+      "show_home": false,
+      "is_available": true,
+      "ingredients": [
+        "Cold Brew Coffee",
+        "Filtered Water"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Ethiopian Pour Over",
+      "short_description": "Single-origin, floral & citrusy.",
+      "description": "Single-origin beans with bright floral notes and a clean, citrusy finish.",
+      "price": 5.5,
+      "image": null,
+      "category_id": 2,
+      "show_home": false,
+      "is_available": true,
+      "ingredients": [
+        "Ethiopian Single-Origin Beans",
+        "Filtered Water"
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Yirgacheffe Pour-over",
+      "short_description": "Floral notes with a distinct citrus finish.",
+      "description": "Floral notes with a distinct citrus finish, sourced directly from smallholder farms in southern Ethiopia.",
+      "price": 6.5,
+      "image": null,
+      "category_id": 2,
+      "show_home": false,
+      "is_available": true,
+      "ingredients": [
+        "Yirgacheffe Beans",
+        "Filtered Water"
+      ]
+    }
+  ],
+  "comments": [
+    {
+      "id": 1,
+      "item_id": 1,
+      "name": "Sara",
+      "comment": "Best espresso I've had in Addis!",
+      "rating": 5,
+      "created_at": "2026-06-28T10:30:00Z"
+    },
+    {
+      "id": 2,
+      "item_id": 1,
+      "name": "Dawit",
+      "comment": "Really smooth and rich.",
+      "rating": 4,
+      "created_at": "2026-06-29T14:15:00Z"
+    }
+  ],
+  "feedback": [
+    {
+      "id": 1,
+      "name": "Abebe Kebede",
+      "comment": "The new menu layout is much easier to read! Love the digital update. The ordering process is so smooth now.",
+      "created_at": "2026-07-02T07:00:00Z"
+    },
+    {
+      "id": 2,
+      "name": null,
+      "comment": "It would be great if we could add custom notes for dietary restrictions directly on the item page before adding to cart.",
+      "created_at": "2026-07-01T12:00:00Z"
+    }
+  ]
+}
